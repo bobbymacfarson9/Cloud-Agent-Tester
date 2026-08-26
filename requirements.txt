@@ -1,0 +1,3 @@
+# Toolchain for reading/analyzing the loading-slip workbooks and traceability CSV.
+pandas==3.0.5
+openpyxl==3.1.5
