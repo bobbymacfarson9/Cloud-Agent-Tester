@@ -1,0 +1,4 @@
+{
+  "name": "Eggroom Shipping Tool",
+  "install": "bash .cursor/install.sh"
+}
